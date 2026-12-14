@@ -1,4 +1,4 @@
-Copyright &copy; Kell Books
+Copyright ©️ Kell Books
 
 Template: Story by HTML5 UP
 html5up.net | @ajlkn
